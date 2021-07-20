@@ -13,7 +13,7 @@ issue, prなどの操作があったとき、自動的にSlackにメッセージ
 
 3. githubコマンドで、対象リポジトリを登録する
 
-/github subscribe yoshinotaichi/test
+/github subscribe YIFAN-888/GRP_1
 
 4.デフォルトだけでなく、全項目を通知させるには、もう1回コマンド
 
